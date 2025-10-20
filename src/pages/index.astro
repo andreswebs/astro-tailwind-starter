@@ -1,0 +1,33 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Welcome to Astro with Tailwind v4">
+	<div class="max-w-4xl mx-auto text-center">
+		<h1 class="text-5xl font-bold mb-6 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+			Welcome to Astro
+		</h1>
+		<p class="text-xl text-gray-600 mb-8 leading-relaxed">
+			This page is powered by <strong class="text-blue-600">Astro</strong> and styled with
+			<strong class="text-purple-600">Tailwind CSS v4</strong>
+		</p>
+
+		<div class="grid md:grid-cols-2 gap-6 mt-12">
+			<div class="bg-white rounded-lg shadow-md p-6 border border-gray-200 hover:shadow-lg transition-shadow">
+				<h2 class="text-2xl font-semibold text-gray-800 mb-3">🚀 Fast & Modern</h2>
+				<p class="text-gray-600">Built with Astro for lightning-fast performance and modern developer experience.</p>
+			</div>
+
+			<div class="bg-white rounded-lg shadow-md p-6 border border-gray-200 hover:shadow-lg transition-shadow">
+				<h2 class="text-2xl font-semibold text-gray-800 mb-3">🎨 Tailwind v4</h2>
+				<p class="text-gray-600">Styled with the latest Tailwind CSS v4 for beautiful, responsive design.</p>
+			</div>
+		</div>
+
+		<div class="mt-12">
+			<button class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-lg transition-colors shadow-md hover:shadow-lg">
+				Get Started
+			</button>
+		</div>
+	</div>
+</Layout>
